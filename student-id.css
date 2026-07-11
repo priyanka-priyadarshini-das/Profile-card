@@ -1,0 +1,83 @@
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    width: 300px;
+
+}
+.card{
+    display: grid;
+    height: 600px;
+    width: 400px;
+    border: 4px;
+    border: solid;
+    border-color: black;
+    border-radius: 10px;
+}
+.head{
+    display: grid;
+    margin-bottom: 10px;
+    text-align: center;
+    background-color: blue;
+    height: 150px;
+}
+.head h1{
+    text-align: center;
+    background-color: blue;
+    margin: 0;
+
+}
+.head h3{
+    display: grid;
+    text-align: center;
+    background-color: blue;
+    margin: 0;
+}
+.head img{
+    display: grid;
+    height: 90px;
+    width: 80px;
+    margin: 0;
+    background-color: blue;
+}
+.profile h3{
+    display: grid;
+   text-align: end;
+    margin: 0;
+}
+.profile img{
+    display: grid;
+    height: 120px ;
+    width: 100px;
+    text-align: center;
+    border:  black 2px solid;
+    margin-left: 40vh;
+
+}
+.img2{
+    display: grid;
+    height: 100px;
+    width: 80px;
+    
+}
+.content p{
+    margin: 9px;
+}
+.content b{
+  
+    margin: 9px;
+
+}
+.sign{
+    display: grid;
+    text-align: end;
+    margin-right: 10px;
+}
+.foot h4{
+    display: grid;
+    text-align: center;
+    margin: 0;
+    background-color: blue;
+   
+}
